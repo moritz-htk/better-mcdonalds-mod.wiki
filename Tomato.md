@@ -30,7 +30,7 @@ When a fully-grown tomato crop is harvested, it drops 1 tomato and 1 to 4 [tomat
 </thead>
 <tbody>
   <tr>
-    <td rowspan="3"><a href="https://github.com/moritz-htk/better-mcdonalds-mod/wiki/Tomato">Tomato</a></td>
+    <td rowspan="3">Tomato</td>
     <td><a href="https://minecraft.wiki/w/Pillager_Outpost">Pillager Outpost</a></td>
     <td>Chest</td>
     <td>1–3</td>
@@ -87,7 +87,7 @@ Tomato is used as an ingredient in some recipes.
 ## Data values
 
 ### ID
-| Name        | [Identifier](https://minecraft.wiki/w/Resource_location) | Form  | [Bock tags](https://minecraft.wiki/w/Tag) | Translation key                          |
+| Name        | [Identifier](https://minecraft.wiki/w/Resource_location) | Form  | [Block tags](https://minecraft.wiki/w/Tag) | Translation key                          |
 |-------------|----------------------------------------------------------|-------|-------------------------------------------|------------------------------------------|
 | Tomato Crop | `tomato_crop`                                            | Block | `bee_growables` `crops`                   | `block.better_mcdonalds_mod.tomato_crop` |
 | Tomato      | `tomato`                                                 | Item  | -                                         | `item.better_mcdonalds_mod.tomato`       |
