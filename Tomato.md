@@ -81,6 +81,11 @@ Tomato is used as an ingredient in some recipes.
         <td><b>Tomato</b></td>
         <td><img src="https://i.imgur.com/ZSZ3NPQ.png"></td>
     </tr>
+    <tr>
+        <td><a href="https://github.com/moritz-htk/better-mcdonalds-mod/wiki/Snack_Salad">Snack Salad</a></td>
+        <td><b>Tomato</b> + <a href="https://github.com/moritz-htk/better-mcdonalds-mod/wiki/Lettuce">Lettuce</a> + <a href="https://minecraft.wiki/w/Carrot">Carrot</a></td>
+        <td><img src="https://i.imgur.com/mhbN5oj.png"></td>
+    </tr>
 </tbody>
 </table>
 
