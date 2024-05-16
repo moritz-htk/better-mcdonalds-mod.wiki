@@ -72,14 +72,14 @@ Tomato is used as an ingredient in some recipes.
 </thead>
 <tbody>
     <tr>
-        <td><a href="https://github.com/moritz-htk/better-mcdonalds-mod/wiki/Ketchup">Ketchup</a></td>
-        <td><a href="https://minecraft.wiki/w/Water_Bucket">Water Bucket</a> + <a href="https://minecraft.wiki/w/Sugar">Sugar</a> + <a href="https://github.com/moritz-htk/better-mcdonalds-mod/wiki/Salt">Salt</a> + <b>Tomato</b></td>
-        <td><img src="https://i.imgur.com/HA5OR0R.png"></td>
-    </tr>
-    <tr>
         <td><a href="https://github.com/moritz-htk/better-mcdonalds-mod/wiki/Tomato_Seeds">Tomato Seeds</a></td>
         <td><b>Tomato</b></td>
         <td><img src="https://i.imgur.com/ZSZ3NPQ.png"></td>
+    </tr>
+    <tr>
+        <td><a href="https://github.com/moritz-htk/better-mcdonalds-mod/wiki/Ketchup">Ketchup</a></td>
+        <td><a href="https://minecraft.wiki/w/Water_Bucket">Water Bucket</a> + <a href="https://minecraft.wiki/w/Sugar">Sugar</a> + <a href="https://github.com/moritz-htk/better-mcdonalds-mod/wiki/Salt">Salt</a> + <b>Tomato</b></td>
+        <td><img src="https://i.imgur.com/HA5OR0R.png"></td>
     </tr>
     <tr>
         <td><a href="https://github.com/moritz-htk/better-mcdonalds-mod/wiki/Snack_Salad">Snack Salad</a></td>
